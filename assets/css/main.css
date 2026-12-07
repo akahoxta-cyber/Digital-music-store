@@ -276,7 +276,7 @@ i {
 }
 
 p {
-    margin: 0 0 2em 0;
+    margin: 0 0 0em 0;
 }
 
 h1,
@@ -288,7 +288,8 @@ h6 {
     color: #ffffff;
     font-weight: 600;
     line-height: 1.65;
-    margin: 0 0 1em 0;
+    margin: 0 0 0.5em 0;
+    text-align: left;
 }
 
 h1 a,
@@ -3063,13 +3064,14 @@ justify-content: center;
 -webkit-align-items: center;
 -ms-align-items: center;
 align-items: center;
-padding: 2em 3em 0.1em 3em ;
+padding: 2em 3em 2em 3em ;
 width: 70%;
 
 .spotlights > section > .content > .inner {
     margin: 0 auto;
     max-width: 100%;
     width: 65em;
+    text-align: center;
 }
 
 .spotlights > section:nth-child(2n) {
@@ -3093,7 +3095,7 @@ width: 70%;
     }
 
     .spotlights > section > .content {
-        width: 60%;
+        width: 100;
     }
 }
 
@@ -3103,7 +3105,7 @@ width: 70%;
     }
 
     .spotlights > section > .content {
-        width: 55%;
+        width: 100;
     }
 }
 
@@ -3547,10 +3549,10 @@ body.is-preload #header.alt {
 }
 
 #banner > .inner .content p {
-    font-size: 0.7em;
+    font-size: 1em;
     font-weight: 600;
     letter-spacing: 0.25em;
-    text-transform: uppercase;
+    text-transform: none;
     text-align: center;
 }
 
@@ -4186,6 +4188,117 @@ body.is-menu-visible #menu .inner {
     background: #ffffff !important;
     color: #242943 !important;
     cursor: pointer;
+}
+
+a[data-product="kE8IU"] {
+    font-size: 20px !important;
+    padding: 16px 32px !important;
+}
+
+.our-green-buy-button {
+    display: inline-block !important;
+    background: linear-gradient(to bottom, #63e396 0%, #47c97b 55%, #35a963 100%) !important;
+    color: #ffffff !important;
+    padding: 18px 38px !important;
+    font-size: 20px !important;
+    font-weight: bold !important;
+    text-decoration: none !important;
+    border-top: 3px solid #8bf0ad !important;
+    border-left: 3px solid #58d98a !important;
+    border-right: 3px solid #257545 !important;
+    border-bottom: 9px solid #174d2d !important;
+    border-radius: 8px !important;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.45) !important;
+    line-height: 1.2 !important;
+    height: auto !important;
+    position: relative !important;
+    width: 180px !important;
+    box-sizing: border-box;
+}
+
+.our-green-buy-button:active {
+    transform: translateY(6px) !important;
+    border-bottom-width: 3px !important;
+}
+
+.release-description {
+    width: 100%;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.release-divider {
+    width: 100%;
+    max-width: 600px;
+    height: 4px;
+    background-color: #ffffff;
+    border: 0;
+    margin: 50px auto;
+    opacity: 1;
+}
+
+.release-preview {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+p.track-description {
+    margin-bottom: 30px;
+}
+
+h3(magin-bottom:12px;)
+
+.product-details iframe {
+    margin-bottom: 20px;
+}
+
+.payhip-buy-button {
+    margin-top: 30px;
+}
+
+.payhip-buy-button {
+    font-size: 18px;
+    padding: 12px 24px;
+}
+
+.payhip-buy-button {
+    font-size: 20px !important;
+    padding: 16px 32px !important;
+}
+
+.our-green-buy-button {
+    display: inline-block !important;
+    box-shadow: 0 7px 0 #1f5f31,
+        0 10px 14px rgba(0, 0, 0, 0.35) !important;
+    border-radius: 7px !important;
+    position: relative;
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.our-green-buy-button:active {
+    transform: translateY(5px);
+    box-shadow: 0 2px 0 #1f5f31,
+        0 4px 7px rgba(0, 0, 0, 0.3) !important;
+}
+
+.our-green-buy-button {
+    margin-top: 40px !important;
+}
+
+/* Musical Bio homepage panel */
+.tiles article.musical-bio-panel {
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 30px;
+}
+
+.tiles article.musical-bio-panel h2 {
+    display: block;
+    margin: 0 0 15px 0;
 }
 }
 }
